@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.thpark.dialfolder",
+      "sha256_cert_fingerprints": [
+        "7E:EB:E1:DF:3F:61:D7:4C:51:57:14:28:39:14:E5:73:8E:50:0D:A1:1F:B0:B5:3D:B2:00:D9:1E:A7:1B:23:00",
+        "76:D0:4C:F4:8C:12:FB:87:D0:93:6B:34:53:B6:56:30:EB:6A:C7:AB:E4:56:C8:4D:53:9D:69:A3:CB:6D:A2:E6"
+      ]
+    }
+  }
+]
